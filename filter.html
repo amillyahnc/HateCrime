@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <title>Country Website Project</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="filter.js"></script>
+  </head>
+  <body onload="init()">
+<div class="container center" id ="banner">
+  <h1>Hate Crime</h1>
+</div>
+<nav class="container" id="navigation bar">
+<a href="index.html">Home</a>
+  <a href="filter.html">Filter</a>
+  <a href="analysis.html">Analysis</a>
+</nav>
+<p>The following webpage is provided to show the difference from the selected hate crimes comitted. By searching up a given borough, cards will be displayed to demonstrate the hate crime and other underlying details.</p>
+ <div style="padding:20px">
+        <h3 style="display:inline;">Search By Precinct</h3>
+        <input type="text" id="precinct" placeholder="Enter Precinct">
+        <a class="button" onclick="ByPrecinct()"> Search </a>
+        <hr>
+    </div>
+    <div id="result" class="container">
+      
+    </div>
+    <div id="output" class="container">
+    </div>
+
+    <div id="footer" class="container center">
+    </body>
+</html>
